@@ -1,0 +1,32 @@
+{
+  "name": "{{name}}",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Nuxt app on Pluggie: the SDK wired, sign-in working and a live todo list.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.3"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test": "vitest run",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@pluggie/sdk": "^0.1.0",
+    "nuxt": "4.7.0",
+    "rolldown": "1.2.19",
+    "vue": "3.5.46",
+    "vue-router": "5.5.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "5.9.3",
+    "vitest": "5.1.1",
+    "vue-tsc": "3.3.14"
+  }
+}
