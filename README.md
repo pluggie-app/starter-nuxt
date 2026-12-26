@@ -1,4 +1,4 @@
-# {{name}}
+# starter-nuxt
 
 A Nuxt app on Pluggie, in TypeScript (Vue 3). This is the `nuxt` kit: the SDK installed and wired,
 email and password sign-in working, a basic `pluggie.yaml` and the folder structure, nothing else.
@@ -7,7 +7,7 @@ The signed-in page lists, adds and live-updates a `todos` collection to show the
 
 ## Five minutes
 
-1. Create the app: `npx create-pluggie-app my-app --template nuxt` (or
+1. Create the app: `git clone https://github.com/pluggie-app/starter-nuxt my-app` (or
    `pluggie init my-app --kit nuxt`), then `cd my-app && npm install`.
 2. Create the collections: `pluggie config apply -f pluggie.yaml`. It makes `todos`, readable and
    writable by the signed-in owner only.
@@ -28,7 +28,7 @@ middleware and `app.vue` send a visitor to `/sign-in` and a signed-in user home.
 - `client.push.register({ token, platform })`: register a device for push notifications.
 - `client.collection(name).upload(file, { field, entryId })`: store a file and attach it to an entry.
 - `client.services.*`: the service operations an end user may call (chat, subscriptions, analytics, ai).
-- The demo apps, built on this kit, show whole products.
+- The [demo apps](https://github.com/pluggie-app/demos), built on this kit, show whole products.
 
 ## Folder structure
 
@@ -61,3 +61,7 @@ tests/                      Vitest with a mocked fetch
 ## API reference
 
 On your Pluggie site (`https://pluggie.app`, or your own origin): [`/docs/api`](https://pluggie.app/docs/api) and `/docs/api/<service id>`; OpenAPI at `/api-reference/openapi/all.json`; Postman at `/api-reference/postman/all.postman_collection.json` with `/api-reference/postman/pluggie.postman_environment.json` (set `baseUrl` and `token` to your own).
+
+## License
+
+MIT
